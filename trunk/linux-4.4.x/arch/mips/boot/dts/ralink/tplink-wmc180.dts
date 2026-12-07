@@ -64,27 +64,27 @@
 
 			partition@0 {
 				label = "Bootloader";
-				reg = <0x0 0x40000>; /* 512k */
+				reg = <0x0 0x140000>; /* 512k */
 			};
 
-			partition@80000 {
-				label = "Config";
-				reg = <0x40000 0x20000>; /* 512k */
+			partition@140000 {
+				label = "factory_info";
+				reg = <0x140000 0x120000>; /* 512k */
 			};
 
 			partition@100000 {
 				label = "Factory";
-				reg = <0x60000 0x20000>; /* 128k */
+				reg = <0x260000 0x120000>; /* 128k */
 			};
 
 			partition@180000 {
-				label = "Crash";
-				reg = <0x180000 0x80000>; /* 512k */
+				label = "Config";
+				reg = <0x380000 0x200000>; /* 512k */
 			};
 
 			partition@200000 {
 				label = "firmware";
-				reg = <0x200000 0x1800000>; /* 24M */
+				reg = <0x580000 0x1800000>; /* 24M */
 			};
 
 			partition@1a00000 {
